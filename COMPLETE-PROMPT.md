@@ -1,0 +1,3 @@
+# Complete Prompt
+
+Create a complete pizza shop website inspired by Pinterest reference https://pin.it/4VQHJht7h in original form: dark cinematic hero, floating steaming pizza, bold headline, orange CTA, flavor selector, exploded ingredients section, cream menu sections, pizza cards carousel, offers, gallery, reviews, FAQ, WhatsApp order +92 321 3548485, glassy header/footer, admin panel static preview, mobile responsive sticky order and bottom nav. No emojis, Google Fonts and Material icons only, premium bold font, equal cards, buttons never break shape.
